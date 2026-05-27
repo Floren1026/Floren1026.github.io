@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chao Yang (杨超) — Academic Homepage</title>
+    <meta name="description" content="Academic homepage of Chao Yang — researcher in remote sensing, image steganography, and state space models.">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌐</text></svg>">
+    <!-- Academic icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.4/css/academicons.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <!-- Language Toggle -->
+    <div class="lang-toggle">
+        <button id="btn-en" class="lang-btn active" onclick="setLang('en')">EN</button>
+        <button id="btn-zh" class="lang-btn" onclick="setLang('zh')">中文</button>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-brand">Chao Yang</a>
+            <ul class="nav-links">
+                <li><a href="#about" data-en="About" data-zh="简介">About</a></li>
+                <li><a href="#research" data-en="Research" data-zh="研究">Research</a></li>
+                <li><a href="#publications" data-en="Publications" data-zh="论文">Publications</a></li>
+                <li><a href="#projects" data-en="Projects" data-zh="项目">Projects</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-container">
+            <div class="hero-avatar">
+                <img src="assets/img/avatar.jpg" alt="Chao Yang" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+                <div class="avatar-placeholder" style="display:none;">
+                    <span>CY</span>
+                </div>
+            </div>
+            <div class="hero-text">
+                <h1>
+                    <span class="en">Chao Yang <span class="chinese-name">(杨超)</span></span>
+                    <span class="zh" style="display:none;">杨超 <span class="en-name">(Chao Yang)</span></span>
+                </h1>
+                <p class="hero-affiliation en">M.S. Student · Remote Sensing · Image Steganography</p>
+                <p class="hero-affiliation zh" style="display:none;">硕士研究生 · 遥感图像 · 图像隐写</p>
+                <div class="hero-links">
+                    <a href="https://github.com/Floren1026" target="_blank" title="GitHub"><i class="fab fa-github"></i> GitHub</a>
+                    <a href="https://scholar.google.com/" target="_blank" title="Google Scholar"><i class="ai ai-google-scholar"></i> Scholar</a>
+                    <a href="mailto:yangchao@example.com" title="Email"><i class="fas fa-envelope"></i> Email</a>
+                    <a href="#" title="CV"><i class="ai ai-cv"></i> <span class="en">CV</span><span class="zh" style="display:none;">简历</span></a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="section-container">
+            <h2 class="section-title">
+                <span class="en">About</span>
+                <span class="zh" style="display:none;">个人简介</span>
+            </h2>
+            <div class="about-content">
+                <div class="en">
+                    <p>
+                        I am a Master's student focusing on <strong>remote sensing image processing</strong> and <strong>deep learning-based image steganography</strong>.
+                        My research interests lie at the intersection of state space models (Mamba), computer vision, and information hiding.
+                    </p>
+                    <p>
+                        I am passionate about developing universal frameworks that can handle remote sensing images with arbitrary spectral bands,
+                        going beyond the limitations of traditional RGB-only approaches.
+                    </p>
+                </div>
+                <div class="zh" style="display:none;">
+                    <p>
+                        我是一名硕士研究生，研究方向为<strong>遥感图像处理</strong>与<strong>基于深度学习的图像隐写</strong>。
+                        研究兴趣涵盖状态空间模型（Mamba）、计算机视觉与信息隐藏的交叉领域。
+                    </p>
+                    <p>
+                        我致力于开发通用框架，能够处理具有任意光谱波段数的遥感图像，突破传统方法仅支持 RGB 图像的局限性。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Research Interests -->
+    <section id="research" class="section section-alt">
+        <div class="section-container">
+            <h2 class="section-title">
+                <span class="en">Research Interests</span>
+                <span class="zh" style="display:none;">研究方向</span>
+            </h2>
+            <div class="research-grid">
+                <div class="research-card">
+                    <div class="research-icon"><i class="fas fa-satellite"></i></div>
+                    <h3 class="en">Remote Sensing</h3>
+                    <h3 class="zh" style="display:none;">遥感图像处理</h3>
+                    <p class="en">Multi/hyperspectral image processing and analysis</p>
+                    <p class="zh" style="display:none;">多光谱/高光谱图像处理与分析</p>
+                </div>
+                <div class="research-card">
+                    <div class="research-icon"><i class="fas fa-eye-slash"></i></div>
+                    <h3 class="en">Image Steganography</h3>
+                    <h3 class="zh" style="display:none;">图像隐写</h3>
+                    <p class="en">Deep learning for secure information hiding</p>
+                    <p class="zh" style="display:none;">深度学习驱动的安全信息隐藏</p>
+                </div>
+                <div class="research-card">
+                    <div class="research-icon"><i class="fas fa-project-diagram"></i></div>
+                    <h3 class="en">State Space Models</h3>
+                    <h3 class="zh" style="display:none;">状态空间模型</h3>
+                    <p class="en">Mamba architectures for vision tasks</p>
+                    <p class="zh" style="display:none;">Mamba 架构在视觉任务中的应用</p>
+                </div>
+                <div class="research-card">
+                    <div class="research-icon"><i class="fas fa-brain"></i></div>
+                    <h3 class="en">Deep Learning</h3>
+                    <h3 class="zh" style="display:none;">深度学习</h3>
+                    <p class="en">Neural network design & representation learning</p>
+                    <p class="zh" style="display:none;">神经网络设计与表征学习</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Publications -->
+    <section id="publications" class="section">
+        <div class="section-container">
+            <h2 class="section-title">
+                <span class="en">Publications</span>
+                <span class="zh" style="display:none;">发表论文</span>
+            </h2>
+            <div class="pub-list">
+                <div class="pub-item">
+                    <div class="pub-thumb">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <div class="pub-info">
+                        <h3 class="pub-title">
+                            URSMamba: Universal Remote Sensing Image Steganography Using State Space Model
+                        </h3>
+                        <p class="pub-authors"><strong>Chao Yang</strong>, Shiyuan Wang, Ying Huang, Mingqiang Guo</p>
+                        <p class="pub-venue">
+                            <span class="pub-journal">Neural Networks</span>, 2026
+                            <span class="pub-publisher">(Elsevier)</span>
+                        </p>
+                        <div class="pub-links">
+                            <a href="https://www.sciencedirect.com/science/article/abs/pii/S0893608026005939" target="_blank" class="pub-btn">
+                                <i class="fas fa-globe"></i> <span class="en">Paper</span><span class="zh" style="display:none;">论文</span>
+                            </a>
+                            <a href="https://github.com/Floren1026/URSMamba" target="_blank" class="pub-btn">
+                                <i class="fab fa-github"></i> Code
+                            </a>
+                            <a href="#" class="pub-btn pub-btn-bibtex" onclick="toggleBibtex(this);return false;">
+                                <i class="fas fa-quote-right"></i> BibTeX
+                            </a>
+                            <pre class="bibtex hidden">@article{yang2026ursmamba,
+  title     = {URSMamba: Universal Remote Sensing Image Steganography Using State Space Model},
+  author    = {Yang, Chao and Wang, Shiyuan and Huang, Ying and Guo, Mingqiang},
+  journal   = {Neural Networks},
+  year      = {2026},
+  doi       = {10.1016/j.neunet.2026.xxxxx},
+  publisher = {Elsevier}
+}</pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section section-alt">
+        <div class="section-container">
+            <h2 class="section-title">
+                <span class="en">Projects</span>
+                <span class="zh" style="display:none;">开源项目</span>
+            </h2>
+            <div class="project-grid">
+                <div class="project-card">
+                    <div class="project-header">
+                        <i class="fab fa-github"></i>
+                        <h3>URSMamba</h3>
+                    </div>
+                    <p class="en">Official PyTorch implementation of universal remote sensing image steganography using State Space Model (Mamba). Achieves SOTA on both multispectral and natural images.</p>
+                    <p class="zh" style="display:none;">基于状态空间模型（Mamba）的通用遥感图像隐写官方 PyTorch 实现。在多光谱和自然图像上均达到最优性能。</p>
+                    <div class="project-tags">
+                        <span>Python</span><span>PyTorch</span><span>Mamba</span><span>Steganography</span>
+                    </div>
+                    <div class="project-stats">
+                        <span><i class="fas fa-star"></i> —</span>
+                        <span><i class="fas fa-code-branch"></i> —</span>
+                    </div>
+                    <a href="https://github.com/Floren1026/URSMamba" target="_blank" class="project-link">
+                        <span class="en">View on GitHub →</span>
+                        <span class="zh" style="display:none;">在 GitHub 上查看 →</span>
+                    </a>
+                </div>
+
+                <div class="project-card project-card-soon">
+                    <div class="project-header">
+                        <i class="fas fa-flask"></i>
+                        <h3 class="en">More Coming Soon</h3>
+                        <h3 class="zh" style="display:none;">更多项目即将上线</h3>
+                    </div>
+                    <p class="en">Stay tuned for more research projects and open-source releases.</p>
+                    <p class="zh" style="display:none;">更多研究项目和开源代码即将发布，敬请关注。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <p>
+                &copy; 2026 Chao Yang &nbsp;·&nbsp;
+                <span class="en">Powered by GitHub Pages</span>
+                <span class="zh" style="display:none;">基于 GitHub Pages 构建</span>
+            </p>
+            <div class="footer-links">
+                <a href="https://github.com/Floren1026" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="mailto:yangchao@example.com"><i class="fas fa-envelope"></i></a>
+                <a href="https://scholar.google.com/" target="_blank"><i class="ai ai-google-scholar"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

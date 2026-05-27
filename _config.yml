@@ -1,0 +1,22 @@
+# Jekyll configuration for GitHub Pages
+title: "Chao Yang (杨超)"
+description: "Academic homepage — Remote Sensing, Image Steganography, State Space Models"
+baseurl: ""
+url: "https://floren1026.github.io"
+
+# Build settings
+markdown: kramdown
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
+
+# Exclude from build
+exclude:
+  - README.md
+  - .gitignore
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: null
